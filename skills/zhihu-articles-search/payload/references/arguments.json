@@ -1,0 +1,156 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "keyword",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "搜索关键词",
+      "descriptionEn": "Search Keywords",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "搜索关键词/Search Keywords",
+        "title": "Keyword"
+      }
+    },
+    {
+      "name": "offset",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "偏移量",
+      "descriptionEn": "Offset",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "偏移量/Offset",
+        "default": "0",
+        "title": "Offset"
+      }
+    },
+    {
+      "name": "limit",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "每页文章数量",
+      "descriptionEn": "Number of articles per page",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "每页文章数量/Number of articles per page",
+        "default": "20",
+        "title": "Limit"
+      }
+    },
+    {
+      "name": "show_all_topics",
+      "in": "query",
+      "required": false,
+      "type": "integer",
+      "descriptionZh": "显示所有主题",
+      "descriptionEn": "Show all topics",
+      "example": "",
+      "schema": {
+        "type": "integer",
+        "description": "显示所有主题/Show all topics",
+        "default": 0,
+        "title": "Show All Topics"
+      }
+    },
+    {
+      "name": "search_source",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "搜索来源",
+      "descriptionEn": "Search Source",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "搜索来源/Search Source",
+        "default": "Normal",
+        "title": "Search Source"
+      }
+    },
+    {
+      "name": "search_hash_id",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "搜索哈希ID",
+      "descriptionEn": "Search Hash ID",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "搜索哈希ID/Search Hash ID",
+        "default": "",
+        "title": "Search Hash Id"
+      }
+    },
+    {
+      "name": "vertical",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "垂类",
+      "descriptionEn": "Vertical Type",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "垂类/Vertical Type",
+        "default": "",
+        "title": "Vertical"
+      }
+    },
+    {
+      "name": "sort",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "排序",
+      "descriptionEn": "Sort",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "排序/Sort",
+        "default": "",
+        "title": "Sort"
+      }
+    },
+    {
+      "name": "time_interval",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "时间间隔",
+      "descriptionEn": "Time Interval",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "时间间隔/Time Interval",
+        "default": "",
+        "title": "Time Interval"
+      }
+    },
+    {
+      "name": "vertical_info",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "垂类信息",
+      "descriptionEn": "Vertical Info",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "垂类信息/Vertical Info",
+        "default": "",
+        "title": "Vertical Info"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
